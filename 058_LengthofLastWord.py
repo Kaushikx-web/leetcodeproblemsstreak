@@ -9,6 +9,6 @@ class Solution(object):
                 break
         return(count)
 
-
+# this is completely based on the string functions
 
         
