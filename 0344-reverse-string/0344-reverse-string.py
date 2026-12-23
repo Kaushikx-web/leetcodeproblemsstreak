@@ -9,4 +9,4 @@ class Solution(object):
         return s
 
 # optimsed code 
-two pointer approach
+#two pointer approach
