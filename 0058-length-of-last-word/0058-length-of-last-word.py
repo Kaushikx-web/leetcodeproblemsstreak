@@ -8,4 +8,4 @@ class Solution(object):
             else:
                 break
         return(count)
-        
+# using string indexing 
